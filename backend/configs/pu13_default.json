@@ -1,0 +1,110 @@
+{
+  "name": "PU-13 default (starter)",
+  "display_size": [
+    480,
+    160
+  ],
+  "rois": [
+    {
+      "name": "menu",
+      "label": "Наименование меню",
+      "type": "text",
+      "rect": [
+        0.02,
+        0.02,
+        0.48,
+        0.16
+      ],
+      "psm": 7
+    },
+    {
+      "name": "time",
+      "label": "Текущее время",
+      "type": "time",
+      "rect": [
+        0.5,
+        0.02,
+        0.18,
+        0.16
+      ],
+      "psm": 7
+    },
+    {
+      "name": "state",
+      "label": "Состояние МНСТО",
+      "type": "state",
+      "rect": [
+        0.7,
+        0.02,
+        0.28,
+        0.16
+      ],
+      "psm": 7
+    },
+    {
+      "name": "latitude",
+      "label": "Широта",
+      "type": "coordinate",
+      "rect": [
+        0.02,
+        0.25,
+        0.44,
+        0.22
+      ],
+      "psm": 7
+    },
+    {
+      "name": "longitude",
+      "label": "Долгота",
+      "type": "coordinate",
+      "rect": [
+        0.02,
+        0.49,
+        0.44,
+        0.22
+      ],
+      "psm": 7
+    },
+    {
+      "name": "course",
+      "label": "Курс",
+      "type": "angle",
+      "rect": [
+        0.5,
+        0.25,
+        0.46,
+        0.22
+      ],
+      "psm": 7
+    },
+    {
+      "name": "height",
+      "label": "Высота",
+      "type": "number",
+      "rect": [
+        0.5,
+        0.49,
+        0.46,
+        0.22
+      ],
+      "psm": 7
+    }
+  ],
+  "state_aliases": {
+    "navigation": [
+      "НАВИГАЦИЯ",
+      "НАВИГАЦИЯ"
+    ],
+    "alignment": [
+      "ВЫСТАВКА",
+      "ГИРОКОМПАС"
+    ],
+    "waiting": [
+      "ОЖИДАНИЕ"
+    ]
+  },
+  "cycle": {
+    "alignment_timeout_seconds": 600,
+    "sample_every_n_frames": 5
+  }
+}
